@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="VerticalPager">
+        <attr name="vp_startPosition" format="integer" />
+        <attr name="vp_scaleEnabled" format="boolean" />
+        <attr name="vp_alphaEnabled" format="boolean" />
+    </declare-styleable>
+</resources>
